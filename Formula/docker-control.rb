@@ -1,19 +1,19 @@
 class DockerControl < Formula
   desc "a CLI tool to control ik docker stack"
   homepage "https://github.com/INTERLIGENT-kommunzieren-GmbH/docker-control"
-  version "2.9.1"
+  version "2.10.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/INTERLIGENT-kommunzieren-GmbH/docker-control/releases/download/2.9.1/docker-control-aarch64-apple-darwin.tar.xz"
-    sha256 "39041e5e697587581f7b4d2087647c396a0674092ca8fd196d5954213596169c"
+    url "https://github.com/INTERLIGENT-kommunzieren-GmbH/docker-control/releases/download/2.10.0/docker-control-aarch64-apple-darwin.tar.xz"
+    sha256 "cd25743633803515a9b612e8218eafba515b16554e057c083499624722ebb109"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/INTERLIGENT-kommunzieren-GmbH/docker-control/releases/download/2.9.1/docker-control-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "eabc2ec61419c5afbc310c551656a258f598c404a3a7e8549c8609592675b383"
+      url "https://github.com/INTERLIGENT-kommunzieren-GmbH/docker-control/releases/download/2.10.0/docker-control-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "face69f149de96a09a9719bdb70041e28ebad695cf15c08d3ccfa125d318c9b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/INTERLIGENT-kommunzieren-GmbH/docker-control/releases/download/2.9.1/docker-control-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bed8b8dc9124019d33d8be3afad42347484894cd854891ffa1ef5a879b59c104"
+      url "https://github.com/INTERLIGENT-kommunzieren-GmbH/docker-control/releases/download/2.10.0/docker-control-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7e414d4effd2becbe116bfc128eb09e791699d3a4832416274def6f8c4c61bdb"
     end
   end
 
